@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hari Vignesh Seenivasan</title>
+  <meta name="description" content="Hari Vignesh Seenivasan — M.Sc. Computer Science student at the University of Bonn focusing on NLP, machine learning, cloud systems, and privacy-preserving iOS engineering.">
+  <meta name="theme-color" content="#fcfcfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
+    })();
+  </script>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <nav class="nav" aria-label="Site navigation">
+        <a class="nav-home" href="#top">Hari Vignesh Seenivasan</a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#background">Background</a>
+          <a href="#skills">Skills</a>
+          <button id="themeToggle" class="theme-btn" type="button">Dark</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="intro">
+        <h1>Hari Vignesh Seenivasan</h1>
+        <p class="subtitle">M.Sc. Computer Science · University of Bonn</p>
+        <p>
+          I am a Computer Science graduate student in Bonn focusing on NLP, applied machine learning,
+          and cloud infrastructure. Recently I led UI and mobile architecture for an on-device healthcare
+          iOS lab project, following a B.Tech. in Computer Science at VIT Chennai and a data engineering
+          internship at Navitas Lifesciences.
+        </p>
+        <p class="intro-links">
+          <a href="mailto:harivignesh2712@gmail.com">harivignesh2712@gmail.com</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/irah02" target="_blank" rel="noopener noreferrer">github.com/irah02</a>
+          <span aria-hidden="true">·</span>
+          <span>Bonn, Germany</span>
+        </p>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Privacy-Preserving Healthcare iOS Suite (iPadOS &amp; iPhoneOS)</h3>
+            <span class="meta">WS 2026/2027</span>
+          </div>
+          <p class="where">University of Bonn Master Lab · UI &amp; Mobile Architecture Lead</p>
+          <p>
+            Dual-target SwiftUI and SwiftData application suite designed around on-device privacy,
+            role separation, and cognitive accessibility. Paired with an offline Apple MLX RAG pipeline
+            team without sending user data off-device.
+          </p>
+          <ul>
+            <li>Built a full clinical/patient iPadOS app alongside a lightweight, LLM-free iPhone companion target sharing core SwiftData/domain models cleanly.</li>
+            <li>Implemented role-based access (<code>PBKDF2-HMAC-SHA256</code> + Keychain), <code>FileProtectionType.complete</code> storage, session handover data wipes, and default-off RAG cache controls.</li>
+            <li>Structured HL7-FHIR R4 export boundaries, <code>≥ 48 pt</code> touch targets, bilingual DE/EN support, strict SwiftLint compliance, and automated Swift Testing suites.</li>
+          </ul>
+          <p class="note">
+            High-level summary only — partner artifacts and repository details remain private under institutional confidentiality.
+          </p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Constrained Multilingual Humor Generation (SemEval 2026 MWAHAHA)</h3>
+            <span class="meta">WS 2025/2026</span>
+          </div>
+          <p class="where">CAISA Lab, University of Bonn · Introduction to NLP (Team Project)</p>
+          <p>
+            Parameter-efficient LLM fine-tuning pipeline for constrained humor generation across
+            English, Spanish, and Chinese. Fine-tuned the base <code>Qwen 2.5 7B</code> model on
+            multilingual joke data using <code>QLoRA</code>.
+          </p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Solar Power Forecasting with a Stacking Ensemble</h3>
+            <span class="meta">2025</span>
+          </div>
+          <p class="where">Vellore Institute of Technology (VIT) · B.Tech. Final Year Project</p>
+          <p>
+            Stacking ensemble combining Generalized Regression Neural Networks (<code>GRNN</code>),
+            Elman Neural Networks (<code>ENN</code>), and Backpropagation Networks (<code>BPN</code>)
+            to improve accuracy and adaptability in solar power forecasting.
+          </p>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Explainable Reinforcement Learning for Autonomous Driving</h3>
+            <span class="meta">VIT</span>
+          </div>
+          <p class="where">Vellore Institute of Technology (VIT) · AI Course Project</p>
+          <p>
+            Applied Explainable RL techniques—interpretable reward models and attention mechanisms—to
+            study transparent trajectory planning and safety-critical driving decisions.
+          </p>
+        </article>
+      </section>
+
+      <section id="background" class="section">
+        <h2>Background</h2>
+
+        <div class="cv-list">
+          <div class="cv-row">
+            <div class="cv-date">Oct 2025 – Present</div>
+            <div class="cv-body">
+              <strong>University of Bonn</strong> — M.Sc. Computer Science
+              <span class="muted">· Bonn, Germany</span>
+              <p class="muted">Focus on AI, NLP, and cloud computing.</p>
+            </div>
+          </div>
+
+          <div class="cv-row">
+            <div class="cv-date">Oct 2023</div>
+            <div class="cv-body">
+              <strong>Navitas Lifesciences Private Limited</strong> — Data Analyst Intern
+              <span class="muted">· Chennai, India</span>
+              <p class="muted">
+                Scraped FDA filings and new drug records, maintained collected datasets in Hadoop,
+                and extracted text from collected images and videos.
+              </p>
+            </div>
+          </div>
+
+          <div class="cv-row">
+            <div class="cv-date">Sep 2021 – Jul 2025</div>
+            <div class="cv-body">
+              <strong>Vellore Institute of Technology (VIT)</strong> — B.Tech. Computer Science &amp; Engineering
+              <span class="muted">· Chennai, India</span>
+              <p class="muted">Final grade: 8.00 / 10.00 CGPA.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2>Skills &amp; Certifications</h2>
+
+        <dl class="spec-list">
+          <div class="spec-row">
+            <dt>Certifications</dt>
+            <dd>AWS Certified Cloud Practitioner · Microsoft Certified: Azure Administrator Associate</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Programming</dt>
+            <dd>Python, Swift, Java, C/C++, JavaScript, R, MATLAB, Bash/Shell</dd>
+          </div>
+          <div class="spec-row">
+            <dt>AI &amp; ML</dt>
+            <dd>PyTorch, TensorFlow, Keras, scikit-learn, QLoRA Fine-Tuning, Apple MLX</dd>
+          </div>
+          <div class="spec-row">
+            <dt>iOS &amp; Data</dt>
+            <dd>SwiftUI, SwiftData, Swift Testing, Scrapy, BeautifulSoup, Hadoop (HDFS, Hive, Sqoop, Pig)</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Cloud &amp; Ops</dt>
+            <dd>AWS, Azure, Docker/Podman, Linux, Git, VMware, KVM, VirtualBox, QEMU</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Languages</dt>
+            <dd>English (C2), German (A2)</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Hari Vignesh Seenivasan</span>
+      <span><a href="mailto:harivignesh2712@gmail.com">harivignesh2712@gmail.com</a></span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
