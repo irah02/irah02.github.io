@@ -37,7 +37,9 @@
         <p class="subtitle">M.Sc. Computer Science · University of Bonn</p>
         <p>
           I am a Computer Science graduate student in Bonn focusing on NLP, applied machine learning,
-          and cloud infrastructure. Recently I led UI and mobile architecture for an on-device healthcare
+          and cloud infrastructure. I created Ripplet, a reactive Rust framework that makes GPUI practical
+          to build applications with, and Quire, a full PDF workbench built on it as the proving application.
+          Recently I led UI and mobile architecture for an on-device healthcare
           iOS lab project, following a B.Tech. in Computer Science at VIT Chennai and a data engineering
           internship at Navitas Lifesciences.
         </p>
@@ -48,12 +50,34 @@
           <span aria-hidden="true">·</span>
           <a href="cv.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
           <span aria-hidden="true">·</span>
+          <a href="lebenslauf.pdf" target="_blank" rel="noopener noreferrer">Lebenslauf (PDF)</a>
+          <span aria-hidden="true">·</span>
           <span>Bonn, Germany</span>
         </p>
       </section>
 
       <section id="projects" class="section">
         <h2>Projects</h2>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Ripplet &amp; Quire — Reactive Rust Framework and PDF Workbench</h3>
+            <span class="meta">2026</span>
+          </div>
+          <p class="where">Creator · Rust, GPUI · <a href="https://github.com/irah02/ripplet" target="_blank" rel="noopener noreferrer">github.com/irah02/ripplet</a> · <a href="https://github.com/irah02/quire" target="_blank" rel="noopener noreferrer">github.com/irah02/quire</a></p>
+          <p>
+            Ripplet abstracts GPUI (Zed's UI framework) behind a Solid-style reactive model — signals,
+            memos and effects — so application code stays declarative instead of fighting a low-level API.
+            Quire, a 268-command PDF workbench (~59,500 lines of Rust: annotations, OCR, comparison,
+            forms, signing, redaction), was built specifically as the proving application: it surfaced and
+            drove fixes for real framework issues, including runaway effects, macOS text rendering and
+            hybrid-GPU startup.
+          </p>
+          <ul>
+            <li>238 passing tests in Ripplet, including randomised fuzz tests of the reactive graph against a reference model and headless UI tests.</li>
+            <li>Clippy with warnings denied, semver checks, CI across Linux, macOS and Windows, and a 31-chapter documentation book.</li>
+          </ul>
+        </article>
 
         <article class="entry">
           <div class="entry-head">
@@ -161,7 +185,7 @@
           </div>
           <div class="spec-row">
             <dt>Programming</dt>
-            <dd>Java, Python, Swift, TypeScript, JavaScript, C/C++, MATLAB</dd>
+            <dd>Rust, Python, Swift, Java, TypeScript, JavaScript, C/C++, MATLAB</dd>
           </div>
           <div class="spec-row">
             <dt>AI &amp; ML</dt>
